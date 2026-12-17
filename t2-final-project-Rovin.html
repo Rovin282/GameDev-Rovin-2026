@@ -34,6 +34,41 @@ function myCheckHit(){
       document.getElementById('myImg01').style.top = '290px' 
       myScore -= 1
       myCheckHit()
+   }
+
+   if ( myHitOther('myImg01','myImg05') ){
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '290px' 
+      myScore -= 1
+      myCheckHit()
+   } 
+
+   if ( myHitOther('myImg01','myTopWall') ){
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '290px' 
+      myScore -= 1
+      myCheckHit()
+   }
+
+   if ( myHitOther('myImg01','myBottomWall') ){
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '290px' 
+      myScore -= 1
+      myCheckHit()
+   }
+
+   if ( myHitOther('myImg01','myLeftWall') ){
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '290px' 
+      myScore -= 1
+      myCheckHit()
+   }
+
+   if ( myHitOther('myImg01','myRightWall') ){
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '290px' 
+      myScore -= 1
+      myCheckHit()
    }   
    
    if ( myHitOther('myImg01','myImg03') ){
@@ -109,15 +144,23 @@ score<br>
 
   <br> move with wasd
   <br> get to the placeholder duck
-  <br> touching red reduces score by 1
+  <br> touching red reduces score by 1 and places you back at the beginning
   <br> touching green increases score by 1
   <br> you die at 0 score
   <br><br>
 
 
-
-
+<!-- images -->
 <img id="myImg01" src="you.png"  style="position:absolute; width:100px; height:80px; left: 50px; top:290px;">
-<img id="myImg02" src="EVILimage.png"  style="position:absolute; width:100px; height:80px; left:350px; top:290px;">
-<img id="myImg03" src="KINDimage.png"  style="position:absolute; width:100px; height:80px; left:350px; top:390px;">
-<img id="myImg04" src="placeholderduck.png"  style="position:absolute; width:100px; height:80px; left:500px; top:500px;">
+<img id="myImg03" src="KINDimage.png"  style="position:absolute; width:50px; height:50px; left:1655px; top:100px;">
+<img id="myImg04" src="placeholderduck.png"  style="position:absolute; width:100px; height:80px; left:700px; top:500px;">
+
+<!-- evil walls or seomthgin idk holy these new chairs are killing me cant relax on these chairs or i'll slide right off them -->
+<img id="myImg05" src="EVILimage.png"  style="position:absolute; width:50px; height:620px; left:500px; top:290px;">
+<img id="myImg02" src="EVILimage.png"  style="position:absolute; width:500px; height:50px; left:500px; top:290px;">
+
+<!-- border -->
+<img id="myTopWall" src="EVILimage.png"  style="position:absolute; width:1850px; height:50px; left:0px; top:-35px;">
+<img id="myBottomWall" src="EVILimage.png"  style="position:absolute; width:1850px; height:10px; left:0px; top:900px;">
+<img id="myLeftWall" src="EVILimage.png"  style="position:absolute; width:35px; height:900px; left:-30px; top:0px;">
+<img id="myRightWall" src="EVILimage.png"  style="position:absolute; width:10px; height:910px; left:1840px; top:0px;">
