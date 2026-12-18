@@ -41,7 +41,14 @@ function myCheckHit(){
       document.getElementById('myImg01').style.top = '290px' 
       myScore -= 1
       myCheckHit()
-   } 
+   }
+
+   if ( myHitOther('myImg01','myImg06') ){
+      document.getElementById('myImg01').style.left = '50px'
+      document.getElementById('myImg01').style.top = '290px' 
+      myScore -= 1
+      myCheckHit()
+   }  
 
    if ( myHitOther('myImg01','myTopWall') ){
       document.getElementById('myImg01').style.left = '50px'
@@ -75,6 +82,13 @@ function myCheckHit(){
        //score
       document.getElementById('myImg03').style.left = '-2000px' 
       myScore += 1
+      myCheckHit()
+   }   
+
+   if ( myHitOther('myImg01','myButton') ){
+       //move right wall surrounding poor placeholder duck
+      document.getElementById('myImg06').style.left = '-2000px'
+      document.getElementById('myButton').style.left = '-2000px'  
       myCheckHit()
    }   
    
@@ -139,10 +153,11 @@ score<br>
   }, 100)
     }">
 
-  <br> move with wasd
+  <br> move with w, a, s, d.
   <br> get to the placeholder duck
   <br> touching red reduces score by 1 and places you back at the beginning
   <br> touching green increases score by 1
+  <br> touching blue does something, usually required to win
   <br> you die at 0 score
   <br><br>
 
@@ -153,11 +168,13 @@ score<br>
 <img id="myImg04" src="placeholderduck.png"  style="position:absolute; width:100px; height:80px; left:700px; top:500px;">
 
 <!-- BLUE image. the button. -->
-<img id="myButton" src="BLUEimage.png"  style="position:absolute; width:100px; height:80px; left:700px; top:500px;">
+<img id="myButton" src="BLUEimage.png"  style="position:absolute; width:50px; height:50px; left:1655px; top:700px;">
 
-<!-- evil walls that kill you or seomthgin idk -->
+<!-- evil walls that kill you or seomthgin idk (5,2,6 surround the placeholderduck, 7 protects button) -->
 <img id="myImg05" src="EVILimage.png"  style="position:absolute; width:50px; height:620px; left:500px; top:290px;">
 <img id="myImg02" src="EVILimage.png"  style="position:absolute; width:500px; height:50px; left:500px; top:290px;">
+<img id="myImg06" src="EVILimage.png"  style="position:absolute; width:50px; height:620px; left:1000px; top:290px;">
+<img id="myImg07" src="EVILimage.png"  style="position:absolute; width:50px; height:500px; left:1475px; top:400px;">
 
 <!-- border -->
 <img id="myTopWall" src="EVILimage.png"  style="position:absolute; width:1850px; height:50px; left:0px; top:-35px;">
